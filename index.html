@@ -10,7 +10,7 @@ button{font:inherit;min-height:44px;padding:8px 16px;border:1px solid #1c2748;bo
 .bar{position:fixed;left:0;right:0;bottom:0;background:#1c2748;padding:12px;display:flex;gap:12px;align-items:center;justify-content:center;color:#fff}.bar button{background:#ffd678;border:0;font-weight:700}
 #out{display:none;margin:20px 0}</style></head><body><main>
 <h1>第 13 集　台灣奇案-周成過台灣</h1><p>邊看邊寫意見，寫的字會留在這支手機裡。寫完按最下面的「複製全部意見」，貼回對話給我。</p>
-<div class="top"><video id="v" src="v.mp4?1798608020" controls playsinline preload="metadata"></video></div>
+<div class="top"><video id="v" src="v.mp4?1798610395" controls playsinline preload="metadata"></video></div>
 <h2>1 片頭、角色介紹</h2>
 <section data-n="1"><p class="t"><b>1</b>片頭：台灣奇案 學英文</p><img loading="lazy" src="i/1.jpg" width="1280" height="720" alt="第 1 張"><button class="go" data-a="0" data-b="3.4">聽這一句</button><textarea rows="2" placeholder="這一句的意見（沒有就空著）" data-k="1" data-x="片頭：台灣奇案 學英文"></textarea></section>
 <section data-n="2"><p class="t"><b>2</b>灰糰 飾 月裡</p><img loading="lazy" src="i/2.jpg" width="1280" height="720" alt="第 2 張"><button class="go" data-a="3.4" data-b="6.0">聽這一句</button><textarea rows="2" placeholder="這一句的意見（沒有就空著）" data-k="2" data-x="灰糰 飾 月裡"></textarea></section>
@@ -165,7 +165,7 @@ button{font:inherit;min-height:44px;padding:8px 16px;border:1px solid #1c2748;bo
 <section><p class="t">整集的意見</p><textarea rows="4" data-k="all" data-x="整集" placeholder="語速、氣氛、配樂……"></textarea></section><textarea id="out" rows="10" readonly></textarea></main>
 <div class="bar"><span id="c">0 個意見</span><button id="cp">複製全部意見</button></div>
 <script>
-const K='EP13-1798608020-',A=[...document.querySelectorAll('textarea[data-k]')],V=document.getElementById('v'),out=document.getElementById('out');let end=1e9;
+const K='EP13-1798610395-',A=[...document.querySelectorAll('textarea[data-k]')],V=document.getElementById('v'),out=document.getElementById('out');let end=1e9;
 const get=k=>{try{return localStorage.getItem(K+k)||''}catch(e){return ''}};
 function cnt(){let n=0;A.forEach(t=>{const y=!!t.value.trim();t.classList.toggle('on',y);n+=y});document.getElementById('c').textContent=n+' 個意見'}
 A.forEach(t=>{t.value=get(t.dataset.k);t.oninput=()=>{try{localStorage.setItem(K+t.dataset.k,t.value)}catch(e){}cnt()}});cnt();
